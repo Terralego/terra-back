@@ -9,7 +9,7 @@ django-storages>=1.7,<1.8
 boto3>=1.9,<=1.10
 weasyprint>=44
 simpleeval>=0.9
-docxtpl>=0.5
+docform>=1.1.0
 python-magic>=0.4
 
 # production

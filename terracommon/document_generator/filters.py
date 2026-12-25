@@ -4,7 +4,7 @@ from tempfile import NamedTemporaryFile
 
 from django.utils.dateparse import parse_datetime
 from docx.shared import Mm
-from docxtpl import InlineImage
+from docform import InlineImage
 from jinja2 import contextfilter
 
 from terracommon.datastore.models import DataStore

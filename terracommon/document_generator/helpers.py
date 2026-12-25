@@ -18,7 +18,7 @@ from django.template.exceptions import \
     TemplateSyntaxError as DjangoTemplateSyntaxError
 from django.utils.functional import cached_property
 from docx.shared import Mm
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 from jinja2 import TemplateSyntaxError
 from magic import from_file
 from weasyprint import HTML
