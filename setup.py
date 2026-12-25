@@ -41,6 +41,6 @@ setup(
         "boto3>=1.9,<=1.10",
         "weasyprint>=44",
         "simpleeval>=0.9",
-        "docxtpl>=0.5",
+        "docform>=1.1.0",
     ]
 )
